@@ -176,6 +176,7 @@ body {
     }
     .rodape__lista {
         margin: auto;
+        display: block;
     }
     .rodape__texto {
         margin: auto;
